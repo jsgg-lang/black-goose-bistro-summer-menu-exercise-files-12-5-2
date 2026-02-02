@@ -8,8 +8,11 @@ body {
 }
 
 h1 {
-    font: bold 1.5rem "Marko One", Georgia, serif;
-    color: olivedrab
+    font: bold 1.5rem "Marko One" Georgia, serif;
+    color: olive;
+    text-shadow: .1em .1em .05em gainsboro;
+    text-transform: uppercase;
+    font-size: 40px;
 }
 
 h1, h2, #info {
@@ -23,8 +26,14 @@ h2 {
     color: cadetblue;
 }
 
+h2 + p {
+    text-align: center;
+    font-style: italic;
+}
+
 dt {
     font-weight: bold;
+    color: olivedrab;
 }
 
 strong {
